@@ -1,0 +1,5 @@
+What is Python?|Python is a programming language.
+How to install Python?|You can install it from python.org.
+What is AI?|AI means Artificial Intelligence.
+asia?|continent.
+India?|country.
